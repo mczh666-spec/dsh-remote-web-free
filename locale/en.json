@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Remote Access (Free)",
+    "description": "Access your local DSH Web remotely for free via Tailscale.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "远程访问（免费版）",
+    "description": "通过 Tailscale 免费远程访问本地 DSH Web。",
+    "detail": "docs/DETAIL.md"
+  }
+}

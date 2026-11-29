@@ -1,0 +1,7 @@
+# dsh-remote-web-free — free remote access for DSH Web via Tailscale.
+# Adds a settings page section and a sidebar footer action.
+- insert:
+    - id: dsh-remote-web-free
+      name: 'dsh-remote-web-free'
+      config:
+        proxyPort: 35166
