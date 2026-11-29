@@ -21,17 +21,21 @@
 
 ## 安装
 
-在 DSH 的 **插件** 页面选择 **Add plugin / 添加插件**，填入：
+在 DSH 的 **插件 → 添加插件** 里，粘贴下面任意一个地址：
+
+**Git 仓库：**
 
 ```
-dsh-remote-web-free
+https://github.com/mczh666-spec/dsh-remote-web-free
 ```
 
-或者使用命令行：
+**Release 压缩包（国内推荐，不走 git clone）：**
 
-```bash
-dsh plugin install dsh-remote-web-free
 ```
+https://github.com/mczh666-spec/dsh-remote-web-free/releases/download/v1.0.0/dsh-remote-web-free-1.0.0.tgz
+```
+
+也可以下载 `.tgz` 后把**本地绝对路径**填进去，或者把 `.tgz` 传到自己的对象存储/CDN 后填那个公网 URL（必须以 `.tgz` 结尾）。
 
 安装后启用 `dsh-remote-web-free` bundle，并重启 DSH。
 
